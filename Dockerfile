@@ -13,9 +13,7 @@ COPY ./Cargo.toml ./Cargo.toml
 RUN head -n $(($(grep -n "\[build-dependencies\]" Cargo.toml | cut -f1 -d:) - 1)) Cargo.toml | sed '/build.rs/d' > \
         Cargo.toml2  && rm Cargo.toml && mv Cargo.toml2 Cargo.toml
 # build to cache dependencies
-# delete build cache to prevent caching issues later on
-RUN cargo build --release \
-        && rm -r ./target/x86_64-unknown-linux-musl/release/.fingerprint/hoc-*
+RUN cargo build --release
 
 # copy original Cargo.toml (HACK)
 COPY ./Cargo.toml ./Cargo.toml
