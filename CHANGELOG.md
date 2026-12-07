@@ -3,11 +3,13 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [UNRELEASED]
+## [1.16.0] 2026-12-07
 
 ### Security
 
 - Fix [RUSTSEC-2026-0418](https://rustsec.org/advisories/RUSTSEC-2026-0418.html) ([#1170](https://github.com/vbrandl/hoc/pull/1170))
+- Fix [RUSTSEC-2026-0649](https://rustsec.org/advisories/RUSTSEC-2026-0649.html) ([#1202](https://github.com/vbrandl/hoc/issues/1202), [#1204](https://github.com/vbrandl/hoc/pull/1204))
+- Fix [RUSTSEC-2026-0650](https://rustsec.org/advisories/RUSTSEC-2026-0650.html) ([#1203](https://github.com/vbrandl/hoc/issues/1203), [#1204](https://github.com/vbrandl/hoc/pull/1204))
 
 ### Dependencies
 - Bump `docker/login-action` from 4.6.0 to 4.8.0 ([#1166](https://github.com/vbrandl/hoc/pull/1166), [#1174](https://github.com/vbrandl/hoc/pull/1174))
