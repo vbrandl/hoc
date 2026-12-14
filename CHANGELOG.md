@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump `nixpkgs` from `e713fda` to `c555305` ([#1207](https://github.com/vbrandl/hoc/pull/1207))
 - Bump `rust-overlay` from `b444040` to `d1fd660` ([#1207](https://github.com/vbrandl/hoc/pull/1207))
 - Bump `alpine` from 3.24.4 to 3.25.0 ([#1206](https://github.com/vbrandl/hoc/pull/1206))
+- Bump `jiff` from 1.1.0 to 1.1.1 ([#1208](https://github.com/vbrandl/hoc/pull/1208))
+- Bump `serde` from 1.0.229 to 1.0.230 ([#1208](https://github.com/vbrandl/hoc/pull/1208))
+- Bump `hyper-util` from 0.1.21 to 0.1.22 ([#1208](https://github.com/vbrandl/hoc/pull/1208))
 
 ## [1.16.0] 2026-12-07
 
