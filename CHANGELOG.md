@@ -7,8 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Dependencies
 - Bump `alpine` from 3.24.4 to 3.25.0 ([#1206](https://github.com/vbrandl/hoc/pull/1206))
-- Bump `nixpkgs` from `e713fda` to `c555305` ([#1207](https://github.com/vbrandl/hoc/pull/1207))
-- Bump `rust-overlay` from `b444040` to `d1fd660` ([#1207](https://github.com/vbrandl/hoc/pull/1207))
+- Bump `nixpkgs` from `e713fda` to `a349d4b` ([#1207](https://github.com/vbrandl/hoc/pull/1207), [#1210](https://github.com/vbrandl/hoc/pull/1210))
+- Bump `rust-overlay` from `b444040` to `620b6d1` ([#1207](https://github.com/vbrandl/hoc/pull/1207), [#1210](https://github.com/vbrandl/hoc/pull/1210))
 - Bump `alpine` from 3.24.4 to 3.25.0 ([#1206](https://github.com/vbrandl/hoc/pull/1206))
 - Bump `jiff` from 1.1.0 to 1.1.1 ([#1209](https://github.com/vbrandl/hoc/pull/1209))
 - Bump `serde` from 1.0.229 to 1.0.230 ([#1209](https://github.com/vbrandl/hoc/pull/1209))
