@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump `serde` from 1.0.229 to 1.0.230 ([#1209](https://github.com/vbrandl/hoc/pull/1209))
 - Bump `tokio` from 1.54.1 to 1.54.2 ([#1209](https://github.com/vbrandl/hoc/pull/1209))
 - Bump `hyper-util` from 0.1.21 to 0.1.22 ([#1209](https://github.com/vbrandl/hoc/pull/1209))
+- Bump `tracing` from 0.1.44 to 0.1.45 ([#1211](https://github.com/vbrandl/hoc/pull/1211))
+- Bump `tracing-subscriber` from 0.3.23 to 0.3.24 ([#1211](https://github.com/vbrandl/hoc/pull/1211))
 
 ## [1.16.0] 2026-12-07
 
