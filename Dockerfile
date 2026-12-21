@@ -27,7 +27,7 @@ COPY ./src ./src
 # build source code
 RUN cargo build --release
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 RUN apk --no-cache add --update git \
         && adduser -D hoc
