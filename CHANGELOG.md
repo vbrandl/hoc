@@ -5,6 +5,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [UNRELEASED]
 
+### Security
+
+- Fix [RUSTSEC-2026-0706](https://rustsec.org/advisories/RUSTSEC-2026-0706.html) ([#1213](https://github.com/vbrandl/hoc/pull/1213), [#1214](https://github.com/vbrandl/hoc/pull/1214))
+
 ### Dependencies
 - Bump `alpine` from 3.24.4 to 3.25.1 ([#1206](https://github.com/vbrandl/hoc/pull/1206), [#1212](https://github.com/vbrandl/hoc/pull/1212))
 - Bump `nixpkgs` from `e713fda` to `a349d4b` ([#1207](https://github.com/vbrandl/hoc/pull/1207), [#1210](https://github.com/vbrandl/hoc/pull/1210))
