@@ -3,6 +3,12 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [UNRELEASED]
+
+### Dependencies
+
+- Bump `rust-toolchain` from 1.100.1 to 1.101.0 ([#1216](https://github.com/vbrandl/hoc/pull/1216))
+
 ## [1.17.0] 2026-12-23
 
 ### Security
