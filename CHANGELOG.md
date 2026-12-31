@@ -6,7 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [UNRELEASED]
 
 ### Dependencies
-
+- Bump `rust-toolchain` from 1.100.1 to 1.101.0 ([#1216](https://github.com/vbrandl/hoc/pull/1216))
+- Bump `thiserror` from 2.0.24 to 2.0.26 ([#1217](https://github.com/vbrandl/hoc/pull/1217))
+- Bump `tokio` from 1.55.0 to 1.55.1 ([#1217](https://github.com/vbrandl/hoc/pull/1217))
 - Bump `rust-toolchain` from 1.100.1 to 1.101.0 ([#1216](https://github.com/vbrandl/hoc/pull/1216))
 
 ## [1.17.0] 2026-12-23
